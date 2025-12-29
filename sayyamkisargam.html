@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sargam & Sayyam | February 2026</title>
+    
+    <!-- External Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Link to Custom CSS -->
+    <link rel="stylesheet" href="sayyamkisargam.css">
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold-antique': '#B8860B',
+                        'bg-silk': '#FBF7F0', 
+                        'ink': '#2D2824',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        cursive: ['Pinyon Script', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased" id="home">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 py-8 px-6 md:px-12 flex flex-col md:flex-row justify-between items-center mix-blend-difference text-white gap-6">
+        <!-- Logo -->
+        <a href="#home" class="nav-logo flex items-center group">
+            <span class="text-3xl tracking-tighter">S</span>
+            <span class="cursive-name text-2xl mx-1 opacity-60 group-hover:opacity-100 transition-opacity">&</span>
+            <span class="text-3xl tracking-tighter">S</span>
+        </a>
+        
+        <!-- Links -->
+        <div class="flex space-x-8 md:space-x-12">
+    <a href="#home" class="text-[10px] tracking-[0.3em] uppercase hover:text-gold-antique transition duration-500">Home</a>
+    <a href="#countdown" class="text-[10px] tracking-[0.3em] uppercase hover:text-gold-antique transition duration-500">Countdown</a>
+    <a href="#story" class="text-[10px] tracking-[0.3em] uppercase hover:text-gold-antique transition duration-500">Journey</a>
+    <a href="#events" class="text-[10px] tracking-[0.3em] uppercase hover:text-gold-antique transition duration-500">Venue</a>
+    <a href="#gallery" class="text-[10px] tracking-[0.3em] uppercase hover:text-gold-antique transition duration-500">Gallery</a>
+</div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="h-[110vh] flex flex-col justify-center items-center text-center relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=80" 
+                 class="w-full h-full object-cover opacity-[0.15] scale-105">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <div class="relative z-10 px-6">
+            <span class="text-[10px] uppercase tracking-widest-extra text-gold-antique mb-16 block font-light opacity-80">The Invitation</span>
+            
+            <div class="mb-4">
+                <h1 class="cursive-name text-8xl md:text-[11rem] text-ink">Sargam</h1>
+                <div class="text-xl md:text-2xl font-serif text-gold-antique my-6 italic opacity-40">&</div>
+                <h1 class="cursive-name text-8xl md:text-[11rem] text-ink">Sayyam</h1>
+            </div>
+            
+            <div class="flex flex-col items-center mt-12">
+                <div class="space-y-6 mb-10">
+                    <h2 class="text-[10px] md:text-[11px] font-sans text-ink uppercase tracking-widest-extra font-semibold opacity-70">From Schoolmates to Soulmates</h2>
+                    <p class="text-xl md:text-2xl font-serif text-gold-antique tracking-[0.2em] font-light italic">
+                        19th & 20th February 2026
+                    </p>
+                </div>
+                <div class="h-16 w-[0.5px] bg-gold-antique/30"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-8">
+
+        <!-- Countdown -->
+        <section id="countdown" class="py-40 flex flex-col items-center reveal">
+    
+    <!-- Section Title -->
+    <h3 class="section-header mb-24 !text-[14px] md:!text-[16px] opacity-60">
+        The Grand Wait
+    </h3>
+
+    <!-- Countdown Grid -->
+    <div class="inline-grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 justify-items-center">
+
+        <div class="timer-circle">
+            <span id="d" class="text-4xl md:text-5xl font-light text-ink">00</span>
+            <small class="text-[8px] uppercase tracking-widest text-gold-antique mt-2">
+                Days
+            </small>
+        </div>
+
+        <div class="timer-circle">
+            <span id="h" class="text-4xl md:text-5xl font-light text-ink">00</span>
+            <small class="text-[8px] uppercase tracking-widest text-gold-antique mt-2">
+                Hours
+            </small>
+        </div>
+
+        <div class="timer-circle">
+            <span id="m" class="text-4xl md:text-5xl font-light text-ink">00</span>
+            <small class="text-[8px] uppercase tracking-widest text-gold-antique mt-2">
+                Minutes
+            </small>
+        </div>
+
+        <div class="timer-circle">
+            <span id="s" class="text-4xl md:text-5xl font-light text-ink">00</span>
+            <small class="text-[8px] uppercase tracking-widest text-gold-antique mt-2">
+                Seconds
+            </small>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Journey Section -->
+        <section id="story" class="py-40 reveal">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-20 items-center">
+        <div class="lg:col-span-6 relative h-[500px] md:h-[700px]">
+            <!-- Top Image -->
+            <div class="absolute top-0 right-0 w-[85%] h-[85%] overflow-hidden rounded-sm shadow-2xl border-[1px] border-gold-antique/10 z-10 p-2 bg-white">
+                <img src="couple1.jpeg" class="w-full h-full object-cover img-editorial" alt="Couple 1">
+            </div>
+
+            <!-- Bottom Partial Image (larger & overlapping more) -->
+            <div class="absolute bottom-0 left-0 w-[65%] h-[60%] -translate-y-16 overflow-hidden rounded-sm shadow-xl border-[1px] border-gold-antique/10 z-20 p-2 bg-white">
+                <img src="couple2.jpeg" class="w-full h-full object-cover img-editorial" alt="Couple 2">
+            </div>
+        </div>
+
+
+                <div class="lg:col-span-6 space-y-12">
+                    <div class="space-y-4">
+                        <h3 class="section-header !text-4xl !italic !normal-case !tracking-tight text-ink">Their Story</h3>
+                        <div class="h-[0.5px] w-16 bg-gold-antique/40"></div>
+                    </div>
+                    <div class="text-ink/80 leading-[2.5] text-lg font-light space-y-10 italic font-serif opacity-90">
+                        <p>It all began with shared textbooks and quiet glances in the familiar halls of school. What started as an awkward childhood friendship slowly blossomed into something extraordinary. Through every whispered secret and shared laugh, Sargam and Sayyam’s paths were subtly intertwined, long before they knew the beautiful journey that lay ahead of them.</p>
+                        <p>Life eventually took them across oceans to Melbourne, chasing dreams under a foreign sky. Yet, as destiny would have it, they rediscovered one another in the heart of Australia. Under the glow of a new city, the familiar comfort of their school days evolved into a deep, unwavering love, proving that some connections are truly written in the stars.</p>
+                        <p>Now, at the threshold of a new chapter, they invite you to witness the beautiful culmination of their journey. From schoolmates to soulmates, the celebration begins amidst the serene peaks of Kasauli, as they pledge their forever surrounded by warmth and love.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Venue & Timeline Section -->
+        <section id="events" class="py-40 relative reveal">
+            <div class="relative z-10 bg-white p-12 md:p-24 shadow-[60px_60px_100px_-30px_rgba(184,134,11,0.06)] rounded-sm border border-gold-antique/5">
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-16 mb-24">
+                    <div class="space-y-6">
+                        <span class="text-[11px] uppercase tracking-widest-extra text-gold-antique font-semibold block opacity-80">The Destination</span>
+                        <div class="space-y-3">
+                            <h4 class="text-6xl md:text-9xl font-serif italic text-ink">Ramada</h4>
+                            <p class="text-2xl font-light text-ink/30 tracking-[0.3em] uppercase">By Wyndham, Kasauli</p>
+                            
+                            <a href="https://maps.google.com/?q=Ramada+Kasauli" target="_blank" 
+                               class="inline-flex items-center group space-x-4 pt-8">
+                                <span class="text-[10px] uppercase tracking-[0.5em] text-ink font-semibold border-b border-gold-antique/30 pb-2 group-hover:border-gold-antique transition duration-500">Navigation Guide</span>
+                                <i class="fa-solid fa-location-dot text-gold-antique group-hover:scale-125 transition duration-500 text-xs opacity-60"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="w-full md:w-96 lg:w-[28rem] h-80 md:h-96 flex-shrink-0 img-frame">
+    <img src="resort.png" 
+         alt="Destination View" 
+         class="w-full h-full object-cover img-editorial rounded-sm">
+</div>
+                </div>
+
+                <div class="pt-24 border-t border-gold-antique/10">
+                    <span class="text-[11px] uppercase tracking-widest-extra text-gold-antique font-bold mb-20 block text-center opacity-70">Timeline of Celebrations</span>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-16 lg:gap-24">
+                        <!-- Haldi -->
+                        <div class="space-y-8 reveal group">
+                            <div class="flex items-center space-x-4 opacity-30 group-hover:opacity-100 transition-opacity duration-700">
+                                <span class="text-sm font-serif italic text-gold-antique">01</span>
+                                <div class="h-[0.5px] flex-grow bg-gold-antique"></div>
+                            </div>
+                            <div class="space-y-3">
+                                <p class="text-[10px] uppercase tracking-[0.4em] text-gold-antique font-semibold">Thursday, 19th Feb</p>
+                                <h5 class="text-3xl font-serif italic text-ink group-hover:text-gold-antique transition-colors duration-500">Haldi Ceremony</h5>
+                            </div>
+                            <div class="pt-6 border-t border-gold-antique/5">
+                                <span class="text-[9px] uppercase tracking-[0.3em] text-gold-antique font-bold mb-2 block opacity-60">Dress Code</span>
+                                <p class="text-base font-light text-ink/70 italic">Soft Yellows & Ochre</p>
+                            </div>
+                        </div>
+
+                        <!-- Cocktail -->
+                        <div class="space-y-8 reveal group">
+                            <div class="flex items-center space-x-4 opacity-30 group-hover:opacity-100 transition-opacity duration-700">
+                                <span class="text-sm font-serif italic text-gold-antique">02</span>
+                                <div class="h-[0.5px] flex-grow bg-gold-antique"></div>
+                            </div>
+                            <div class="space-y-3">
+                                <p class="text-[10px] uppercase tracking-[0.4em] text-gold-antique font-semibold">Thursday, 19th Feb</p>
+                                <h5 class="text-3xl font-serif italic text-ink group-hover:text-gold-antique transition-colors duration-500">Cocktail Night</h5>
+                            </div>
+                            <div class="pt-6 border-t border-gold-antique/5">
+                                <span class="text-[9px] uppercase tracking-[0.3em] text-gold-antique font-bold mb-2 block opacity-60">Dress Code</span>
+                                <p class="text-base font-light text-ink/70 italic">Evening Glamour</p>
+                            </div>
+                        </div>
+
+                        <!-- Wedding -->
+                        <div class="space-y-8 reveal group">
+                            <div class="flex items-center space-x-4 opacity-30 group-hover:opacity-100 transition-opacity duration-700">
+                                <span class="text-sm font-serif italic text-gold-antique">03</span>
+                                <div class="h-[0.5px] flex-grow bg-gold-antique"></div>
+                            </div>
+                            <div class="space-y-3">
+                                <p class="text-[10px] uppercase tracking-[0.4em] text-gold-antique font-semibold">Friday, 20th Feb</p>
+                                <h5 class="text-3xl font-serif italic text-ink group-hover:text-gold-antique transition-colors duration-500">Wedding Day</h5>
+                            </div>
+                            <div class="pt-6 border-t border-gold-antique/5">
+                                <span class="text-[9px] uppercase tracking-[0.3em] text-gold-antique font-bold mb-2 block opacity-60">Dress Code</span>
+                                <p class="text-base font-light text-ink/70 italic">Royal Indian Heritage</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Memories -->
+        <section id="gallery" class="py-40 text-center reveal">
+  <div class="max-w-4xl mx-auto py-28 px-10 rounded-sm bg-white/50 backdrop-blur-md border border-gold-antique/10 shadow-[0_30px_70px_rgba(184,134,11,0.03)]">
+    <h3 class="section-header mb-10 !text-xl tracking-[0.5em]">Wedding Album</h3>
+    <p class="text-ink/60 italic font-serif text-lg mb-16 max-w-lg mx-auto leading-relaxed">
+      We’d love to see the event from your eyes! Scan the QR code or click the link below to upload your photos.
+    </p>
+    
+    <div class="flex flex-col items-center space-y-12">
+      <a href="https://www.dropbox.com/request/LgOOqVWA72GriN1kB6wi" target="_blank" class="p-5 bg-white border border-gold-antique/10 shadow-sm rounded-xl block hover:border-gold-antique hover:shadow-xl transition-all duration-700">
+        <img src="qr.png" alt="QR Code" class="w-32 h-32 opacity-80">
+      </a>
+      <div class="space-y-3">
+        <p class="text-[9px] uppercase tracking-widest text-ink/30 font-semibold">Or use this link:</p>
+        <a href="https://www.dropbox.com/request/LgOOqVWA72GriN1kB6wi" target="_blank" class="text-sm tracking-[0.4em] text-gold-antique hover:opacity-60 transition duration-500 border-b border-gold-antique/20 pb-1 font-medium uppercase">
+          Upload Photos
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-bg-silk py-32 text-center">
+        <div class="max-w-4xl mx-auto px-6 space-y-16">
+            <div class="space-y-4">
+                <h2 class="cursive-name text-7xl md:text-8xl opacity-90">Sargam & Sayyam</h2>
+                <p class="text-[10px] uppercase tracking-widest-extra text-gold-antique/60">19th & 20th February 2026 . Kasauli</p>
+            </div>
+            
+            <div class="pt-16 border-t border-white/5 space-y-4">
+                <p class="text-2xl font-serif italic text-gold-antique opacity-80">With love, Tuteja's</p>
+                <p class="text-[8px] uppercase tracking-widest-extra opacity-20 font-semibold pt-10">Exclusively crafted for the couple</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to external JS -->
+    <script src="sayyamkisargam.js"></script>
+</body>
+</html>
